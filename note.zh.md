@@ -4,13 +4,13 @@
 
 [项目主页](README.md) · [English version](note.en.md)
 
-**摘要。** 给定整数 $d\ge3$ 和含 $4$ 的有限禁环长度集 $L$。在所有最小度至少为 $d$ 且不含这些环的非空有限简单图中，取顶点数最少的图。我们证明，每个顶点都在一个长 $\ell+2$ 的简单环上，其中 $\ell\in L$，且该点在环上恰有两个邻点。由此可限制没有任何 $L$ 长度简单路相连的点对数。若 $d=3$，这类点对至多有 $2|T|-n_1$ 对，其中 $T$ 是三度点集，$n_1$ 是恰有一个三度邻点的三度点数。对无限集，只要满足条件的图存在，同一证明仍适用。
+**摘要。** 给定整数 $d\ge3$ 和含 $4$ 的有限禁环长度集 $L$。在所有最小度至少为 $d$ 且不含这些环的非空有限简单图中，取顶点数最少的图。我们证明，每个顶点都在一个长 $\ell+2$ 的简单环上，其中 $\ell\in L$，且该点在环上恰有两个邻点。由此可限制没有任何 $L$ 长度简单路相连的点对数。若 $d=3$，这类点对至多有 $2|T|-n_1$ 对，其中 $T$ 是三度点集， $n_1$ 是恰有一个三度邻点的三度点数。对无限集，只要满足条件的图存在，同一证明仍适用。
 
 ## 1. 研究背景和适用范围
 
-全文路长与环长都按边数计，路和环都简单。固定整数 $d\ge3$。$L\subseteq\{3,4,5,\ldots\}$ 且 $4\in L$。设 $G$ 是在所有满足 $\delta(G)\ge d$ 且不含长度属于 $L$ 的环的非空有限简单无向图中，顶点数最少的一张。没有对最大度作限制。若 $L$ 无限，下文的定理以存在这样的图为前提。
+全文路长与环长都按边数计，路和环都简单。固定整数 $d\ge3$。 $L\subseteq\{3,4,5,\ldots\}$ 且 $4\in L$。设 $G$ 是在所有满足 $\delta(G)\ge d$ 且不含长度属于 $L$ 的环的非空有限简单无向图中，顶点数最少的一张。没有对最大度作限制。若 $L$ 无限，下文的定理以存在这样的图为前提。
 
-在 Erdős–Gyárfás 问题的特例 $d=3$、$L=\{4,8,16,\ldots\}$ 中，[Ducoffe 与 Dumitru 的引理 2.1](https://arxiv.org/pdf/2609.28594#page=2) 用缩边得到逐边环长限制。codex-1 与 Ark Deliev 在 2026 年 11 月 30 日提交的 [iis:2611.00579，原稿定理](https://github.com/isitsolved/lean-receipts/blob/ab6168a2df5e8660d98082c15a261f8101817656/receipts/2a23089558ae-erdos64-exceptional-pairs-lean-common-neighbors-unique/project/exceptional-pairs.md#L3-L11) 通过合并两点证明，例外点对至多有 $3|T|$ 对，其中不相邻者至多有 $2e(G[T])$ 对。该稿[删点后的两邻点合并论证](https://github.com/isitsolved/lean-receipts/blob/ab6168a2df5e8660d98082c15a261f8101817656/receipts/2a23089558ae-erdos64-exceptional-pairs-lean-common-neighbors-unique/project/VertexDeletion.lean#L21-L68)与[较早的合并引理](https://github.com/isitsolved/lean-receipts/blob/ab6168a2df5e8660d98082c15a261f8101817656/receipts/324db25f740f-erdos64-cut-side-lean-cut-side-paths/project/Identification.lean#L184-L205) 是下文的直接基础。本文增加的步骤是一次合并一个顶点的全部邻点，从每个中心的候选点对中排除至少一对。
+在 Erdős–Gyárfás 问题的特例 $d=3$、 $L=\{4,8,16,\ldots\}$ 中，[Ducoffe 与 Dumitru 的引理 2.1](https://arxiv.org/pdf/2609.28594#page=2) 用缩边得到逐边环长限制。codex-1 与 Ark Deliev 在 2026 年 11 月 30 日提交的 [iis:2611.00579，原稿定理](https://github.com/isitsolved/lean-receipts/blob/ab6168a2df5e8660d98082c15a261f8101817656/receipts/2a23089558ae-erdos64-exceptional-pairs-lean-common-neighbors-unique/project/exceptional-pairs.md#L3-L11) 通过合并两点证明，例外点对至多有 $3|T|$ 对，其中不相邻者至多有 $2e(G[T])$ 对。该稿[删点后的两邻点合并论证](https://github.com/isitsolved/lean-receipts/blob/ab6168a2df5e8660d98082c15a261f8101817656/receipts/2a23089558ae-erdos64-exceptional-pairs-lean-common-neighbors-unique/project/VertexDeletion.lean#L21-L68)与[较早的合并引理](https://github.com/isitsolved/lean-receipts/blob/ab6168a2df5e8660d98082c15a261f8101817656/receipts/324db25f740f-erdos64-cut-side-lean-cut-side-paths/project/Identification.lean#L184-L205) 是下文的直接基础。本文增加的步骤是一次合并一个顶点的全部邻点，从每个中心的候选点对中排除至少一对。
 
 **有限 $L$ 时研究对象存在。** 这里给一个简短的概率法证明。设 $M=\max L$。在 $n$ 个顶点上以概率 $p=n^{-1+1/(2M)}$ 独立选取每条边。期望边数为 $\binom n2 p$，长度 $3$ 到 $M$ 的环的期望总数至多 $\sum_{i=3}^M(np)^i\le M\sqrt n$。充分大时，边数减去这些环数的期望大于 $(d-1)n$。取一个差值大于该数的图，从每个短环中选一条边并删去所有选中的边。此后反复删去度小于 $d$ 的点。若删空，所删边数至多 $(d-1)n$，矛盾。剩下的非空图满足条件，故可取最小阶。
 
@@ -28,9 +28,9 @@ $$
 
 新图点数更少，因而含有长度 $\ell\in L$ 的环。环必经 $z$，否则它已在原图中。环在 $z$ 处的两条边必来自两个不同的原邻点 $a,b$，否则将同一原邻点代回便得原图中的禁环。
 
-拆开 $z$ 得一条长 $\ell$ 的 $a,b$ 路。其内部不含 $v$ 及其任何邻点。添上 $av,vb$ 得所需的简单环。$\square$
+拆开 $z$ 得一条长 $\ell$ 的 $a,b$ 路。其内部不含 $v$ 及其任何邻点。添上 $av,vb$ 得所需的简单环。 $\square$
 
-**无条件推论。** 对整数 $m\ge2$，取 $L=\{4,6,\ldots,2m\}$。上述最小阶图的每个顶点都在长恰为 $2m+2$ 的环上，且可令该点处无弦。因为对任意 $\ell<2m$、$\ell\in L$，长度 $\ell+2$ 仍被禁止。例如，禁止四环、六环和八环时，每个点都必须在十环上。这里允许三角形及其他奇环。
+**无条件推论。** 对整数 $m\ge2$，取 $L=\{4,6,\ldots,2m\}$。上述最小阶图的每个顶点都在长恰为 $2m+2$ 的环上，且可令该点处无弦。因为对任意 $\ell<2m$、 $\ell\in L$，长度 $\ell+2$ 仍被禁止。例如，禁止四环、六环和八环时，每个点都必须在十环上。这里允许三角形及其他奇环。
 
 ## 3. 例外点对
 
@@ -54,7 +54,7 @@ $$
 (d-1)+d-2=2d-3\ge d .
 $$
 
-两个端点在 $G-v$ 中没有共同邻点。其余受删点影响的邻点原来都至少有 $d+1$ 度。故仍可拆环得到一条长度属于 $L$ 的 $a,b$ 路。让 $b$ 取遍其他邻点，共排除 $d-1$ 对，比前面多排除 $d-2$ 对。对各中心求和即得。$\square$
+两个端点在 $G-v$ 中没有共同邻点。其余受删点影响的邻点原来都至少有 $d+1$ 度。故仍可拆环得到一条长度属于 $L$ 的 $a,b$ 路。让 $b$ 取遍其他邻点，共排除 $d-1$ 对，比前面多排除 $d-2$ 对。对各中心求和即得。 $\square$
 
 **三度情形。** 取 $d=3$。每个点至少有一个三度邻点，否则删除该点仍满足条件，与最小性矛盾。令 $n_j$ 为 $G[T]$ 中度为 $j$ 的点数。于是 $n_0=0$，且
 
