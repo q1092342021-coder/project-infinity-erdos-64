@@ -1,0 +1,52 @@
+{
+  "countCycles": {
+    "6": 19
+  },
+  "cases": {
+    "2": 627,
+    "4": 73150
+  },
+  "shorter": {
+    "4": {
+      "all": 1,
+      "deleted": 1,
+      "shiftOne": 0
+    },
+    "6": {
+      "all": 8,
+      "deleted": 3,
+      "shiftOne": 5
+    },
+    "8": {
+      "all": 21,
+      "deleted": 10,
+      "shiftOne": 11
+    }
+  },
+  "samples": [
+    {
+      "n": 2,
+      "vertices": 76,
+      "distance": 10,
+      "connectedAfterDeletion": 65
+    },
+    {
+      "n": 3,
+      "vertices": 114,
+      "distance": 10,
+      "connectedAfterDeletion": 103
+    },
+    {
+      "n": 5,
+      "vertices": 190,
+      "distance": 10,
+      "connectedAfterDeletion": 179
+    },
+    {
+      "n": 11,
+      "vertices": 418,
+      "distance": 10,
+      "connectedAfterDeletion": 407
+    }
+  ]
+}

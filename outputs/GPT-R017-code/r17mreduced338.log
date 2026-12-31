@@ -1,0 +1,16 @@
+total A=3 n=31 mode=31 rows=0 calls=0 time=0.000
+total A=3 n=32 mode=31 rows=0 calls=0 time=0.011
+P=16 B=17 a=1 b=3 root=4 need=0 calls=205675
+total A=3 n=33 mode=31 rows=1 calls=205675 time=0.045
+P=17 B=17 a=3 b=1 root=4 need=0 calls=139662
+total A=3 n=34 mode=31 rows=1 calls=139662 time=0.073
+P=17 B=18 a=1 b=3 root=4 need=0 calls=525278
+total A=3 n=35 mode=31 rows=1 calls=525278 time=0.144
+P=18 B=18 a=3 b=1 root=4 need=0 calls=299238
+total A=3 n=36 mode=31 rows=1 calls=299238 time=0.182
+P=18 B=19 a=3 b=1 root=4 need=0 calls=298904
+P=18 B=19 a=1 b=3 root=4 need=0 calls=1104254
+total A=3 n=37 mode=31 rows=2 calls=1403158 time=0.342
+P=19 B=19 a=3 b=1 root=4 need=0 calls=702775
+P=18 B=20 a=1 b=3 root=4 need=0 calls=1104254
+total A=3 n=38 mode=31 rows=2 calls=1807029 time=0.562

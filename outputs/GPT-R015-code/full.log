@@ -1,0 +1,17 @@
+{"name":"example38","n":38,"maxDegree":3,"cycle16":[0,1,2,3,4,5,11,22,34,28,16,15,7,14,12,6]}
+{"name":"example72","n":72,"maxDegree":4,"cycle16":[0,1,5,13,7,2,8,17,9,19,33,51,41,24,12,4]}
+QueueSplit 37 6 8 0 {"n":37,"g":6,"limit":8,"relaxed":false,"calls":2026,"checks":1492,"found":false}
+QueueSplit 38 6 8 0 {"n":38,"g":6,"limit":8,"relaxed":false,"calls":1196,"checks":898,"found":true}
+{"name":"QueueSplit 38 6 8 0","n":38,"maxDegree":3,"cycle16":[0,1,2,3,4,5,11,22,34,28,16,15,7,14,12,6]}
+ShellQueue 42 8 raw=1497 classes=19 images=1497 cap=42 lim=8 calls=2292 checks=1532 found=false
+ShellQueue 75 8 raw=1 classes=1 images=24 cap=75 lim=8 calls=689914 checks=607042 found=true
+{"name":"ShellQueue 75 8","n":72,"maxDegree":4,"cycle16":[0,1,5,13,7,2,8,17,9,19,33,51,41,24,12,4]}
+r15mc 18 c 3 8 none M=18 D=3 mode=3 lim=8 calls=95 pivots=61 tests=657 maxL=12 time=0.036
+r15mc 19 c 3 8 witness P=19 B=19 calls=71
+{"name":"r15mc 19 c 3 8","n":38,"maxDegree":3,"cycle16":[0,19,1,22,3,20,4,24,9,35,10,26,2,23,5,21]}
+r15mp 38 h 3 8 witness P=38 B=40 calls=828655
+{"name":"r15mp 38 h 3 8","n":78,"maxDegree":5,"cycle16":[0,38,1,42,9,44,2,45,13,65,33,60,21,50,5,40]}
+r15mc 47 c 3 16 none M=47 D=3 mode=3 lim=16 calls=2795656 pivots=2083991 tests=2743608 maxL=33 time=4.005
+r15mp 47 h 3 16 none M=47 D=4 mode=3 lim=16 calls=30130670 pivots=21873067 tests=36004737 maxL=33 time=75.864
+r15mc 51 c 3 16 none M=51 D=3 mode=3 lim=16 calls=16180618 pivots=11926616 tests=15965340 maxL=36 time=23.943
+OK full

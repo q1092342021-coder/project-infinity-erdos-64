@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite Project Infinity, version 0.2, the report identifier and section, and the permanent link to the exact commit consulted."
+title: "Project Infinity — Erdős Problem 64: research notes and verification programs"
+authors:
+  - name: "Project Infinity"
+version: "0.2"
+date-released: 2026-12-31
+repository-code: "https://github.com/q1092342021-coder/project-infinity-erdos-64"
+abstract: "AI-assisted research drafts and reproducible computations on prescribed cycle lengths. The project reports partial results and does not claim a solution or priority."

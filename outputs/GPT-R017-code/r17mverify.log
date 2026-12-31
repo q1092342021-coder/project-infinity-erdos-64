@@ -1,0 +1,23 @@
+reproduced r17mreduced235.log
+reproduced r17mreduced36.log
+reproduced r17mreduced37.log
+reproduced r17mreduced38.log
+reproduced r17mreduced39.log
+reproduced r17mreduced40.log
+reproduced r17mreduced338.log
+reproduced r17mreduced339.log
+reproduced r17mreduced340.log
+reproduced r17mreduced439.log
+reproduced r17mreduced440.log
+{"path":"r17mreduced235.log","branches":4,"calls":2408287,"seen":0,"histogram":{}}
+{"path":"r17mreduced36.log","branches":2,"calls":7848259,"seen":14,"histogram":{"10":42}}
+{"path":"r17mreduced37.log","branches":1,"calls":763874,"seen":0,"histogram":{}}
+{"path":"r17mreduced38.log","branches":2,"calls":47460500,"seen":450,"histogram":{"8":670,"10":230,"12":450}}
+{"path":"r17mreduced39.log","branches":1,"calls":1601605,"seen":0,"histogram":{}}
+{"path":"r17mreduced40.log","branches":3,"calls":364940181,"seen":134,"histogram":{"8":161,"10":241}}
+{"path":"r17mreduced338.log","branches":8,"calls":4380040,"seen":0,"histogram":{}}
+{"path":"r17mreduced339.log","branches":2,"calls":2924982,"seen":0,"histogram":{}}
+{"path":"r17mreduced340.log","branches":3,"calls":6817203,"seen":0,"histogram":{}}
+{"path":"r17mreduced439.log","branches":10,"calls":3540012,"seen":0,"histogram":{}}
+{"path":"r17mreduced440.log","branches":2,"calls":2547334,"seen":0,"histogram":{}}
+{"calls":445232277,"leaves":598,"pairings":1794}

@@ -1,0 +1,16 @@
+{"description":"38 minus 0 edges","flip":0,"white":19,"lowW":0,"lowB":0,"choices":1,"D":57,"Q3":57,"Q2":0,"T":228,"Z":0}
+{"description":"38 minus 0 edges","flip":1,"white":19,"lowW":0,"lowB":0,"choices":1,"D":57,"Q3":57,"Q2":0,"T":228,"Z":0}
+{"description":"38 minus 1 edges","flip":0,"white":19,"lowW":1,"lowB":1,"choices":1,"D":50,"Q3":51,"Q2":1,"T":212,"Z":9}
+{"description":"38 minus 1 edges","flip":1,"white":19,"lowW":1,"lowB":1,"choices":1,"D":50,"Q3":51,"Q2":1,"T":212,"Z":9}
+{"description":"38 minus 2 edges","flip":0,"white":19,"lowW":2,"lowB":2,"choices":1,"D":46,"Q3":48,"Q2":2,"T":198,"Z":19}
+{"description":"38 minus 2 edges","flip":1,"white":19,"lowW":2,"lowB":2,"choices":1,"D":46,"Q3":48,"Q2":2,"T":198,"Z":19}
+{"description":"72 minus 0 edges","flip":0,"white":36,"lowW":0,"lowB":0,"choices":243,"D":20898,"Q3":20898,"Q2":0,"T":119556,"Z":54432}
+{"description":"72 minus 0 edges","flip":1,"white":36,"lowW":0,"lowB":0,"choices":243,"D":21303,"Q3":21303,"Q2":0,"T":119556,"Z":54837}
+{"description":"72 minus 1 edges","flip":0,"white":36,"lowW":1,"lowB":1,"choices":243,"D":19197,"Q3":19440,"Q2":243,"T":114696,"Z":57591}
+{"description":"72 minus 1 edges","flip":1,"white":36,"lowW":1,"lowB":1,"choices":243,"D":19926,"Q3":20331,"Q2":405,"T":115668,"Z":57348}
+{"description":"72 minus 2 edges","flip":0,"white":36,"lowW":2,"lowB":2,"choices":243,"D":18306,"Q3":18711,"Q2":405,"T":110565,"Z":60831}
+{"description":"72 minus 2 edges","flip":1,"white":36,"lowW":2,"lowB":2,"choices":243,"D":19602,"Q3":20007,"Q2":405,"T":112023,"Z":60669}
+{"description":"72 two low vertices on the same side","flip":0,"white":36,"lowW":0,"lowB":2,"choices":243,"D":17496,"Q3":17496,"Q2":0,"T":109836,"Z":60750}
+{"description":"72 two low vertices on the same side","flip":1,"white":36,"lowW":2,"lowB":0,"choices":27,"D":2187,"Q3":2187,"Q2":0,"T":12852,"Z":6345}
+{"description":"72 one degree-four vertex reduced to two","flip":0,"white":36,"lowW":1,"lowB":2,"choices":243,"D":17982,"Q3":18225,"Q2":243,"T":110322,"Z":60750}
+{"description":"72 one degree-four vertex reduced to two","flip":1,"white":36,"lowW":2,"lowB":1,"choices":81,"D":6507,"Q3":6507,"Q2":0,"T":37908,"Z":19629}

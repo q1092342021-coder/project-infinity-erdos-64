@@ -1,0 +1,2 @@
+{"shortIsR":true,"cut0":11,"cut1":313,"levels":[59,1,0,0],"live":0,"first":{"min":10,"vertex":17,"max":42,"candidates":1950,"pass":0,"status":0},"example":null}
+{"shortIsR":false,"cut0":12,"cut1":306,"levels":[65,1,0,0],"live":0,"first":{"min":8,"vertex":17,"max":41,"candidates":1809,"pass":0,"status":0},"example":null}

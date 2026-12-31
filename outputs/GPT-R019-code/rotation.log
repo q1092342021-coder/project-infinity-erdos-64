@@ -1,0 +1,14 @@
+{"k":2,"w":2,"profile":"all","n":1,"isolated":0,"checks":0,"even":0,"total":1,"eligible":0,"positive":0,"unique":0,"choices":0}
+{"k":2,"w":3,"profile":"all","n":10,"isolated":3,"checks":12,"even":6,"total":9,"eligible":1,"positive":1,"unique":0,"choices":0}
+{"k":2,"w":4,"profile":"all","n":66,"isolated":34,"checks":124,"even":64,"total":60,"eligible":15,"positive":15,"unique":6,"choices":6,"sample":[7,11]}
+{"k":3,"w":3,"profile":"all","n":20,"isolated":3,"checks":15,"even":6,"total":16,"eligible":1,"positive":1,"unique":0,"choices":0}
+{"k":3,"w":4,"profile":"all","n":286,"isolated":74,"checks":340,"even":160,"total":368,"eligible":35,"positive":35,"unique":0,"choices":0}
+{"k":3,"w":5,"profile":"all","n":3276,"isolated":1240,"checks":5370,"even":2640,"total":6160,"eligible":816,"positive":776,"unique":60,"choices":60,"sample":[7,11,21]}
+{"k":4,"w":4,"profile":"all","n":1001,"isolated":134,"checks":740,"even":320,"total":1389,"eligible":70,"positive":50,"unique":0,"choices":0}
+{"k":4,"w":5,"profile":"all","n":23751,"isolated":4665,"checks":24180,"even":11440,"total":83280,"eligible":3876,"positive":3541,"unique":0,"choices":0}
+{"k":4,"w":6,"profile":"all","n":487635,"isolated":128176,"checks":643356,"even":314496,"total":3440520,"eligible":148995,"positive":141700,"unique":2160,"choices":2880,"sample":[7,11,21,41]}
+{"k":3,"w":6,"profile":"cubic","n":1540,"isolated":1040,"checks":13860,"even":0,"total":1560,"eligible":1540,"positive":920,"unique":480,"choices":480,"sample":[7,25,42]}
+{"k":4,"w":7,"profile":"cubic","n":73815,"isolated":48160,"checks":885780,"even":0,"total":76335,"eligible":73815,"positive":38885,"unique":16380,"choices":16380,"sample":[7,11,49,84]}
+{"k":5,"w":5,"profile":"cubic","n":2002,"isolated":270,"checks":30030,"even":0,"total":4716,"eligible":2002,"positive":802,"unique":0,"choices":0}
+{"k":5,"w":6,"profile":"cubic","n":42504,"isolated":11192,"checks":637560,"even":0,"total":98208,"eligible":42504,"positive":24384,"unique":0,"choices":0}
+{"k":5,"w":7,"profile":"cubic","n":575757,"isolated":257411,"checks":8636355,"even":0,"total":951300,"eligible":575757,"positive":328146,"unique":60480,"choices":60480,"sample":[7,11,21,41,81]}

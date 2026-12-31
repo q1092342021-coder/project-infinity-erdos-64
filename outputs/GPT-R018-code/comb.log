@@ -1,0 +1,7 @@
+{"l":16,"sign":-1,"vertices":24,"edges":26,"min":2,"covered":26,"cycles":6,"powers":[],"paths":{"8":1,"16":2}}
+{"l":32,"sign":-1,"vertices":40,"edges":46,"min":2,"covered":46,"cycles":60,"powers":[],"paths":{"8":3,"16":4,"32":2}}
+{"l":32,"sign":1,"vertices":40,"edges":46,"min":2,"covered":46,"cycles":45,"powers":[16,32],"paths":{"8":3,"16":2,"32":2}}
+{"l":64,"sign":-1,"vertices":72,"edges":86,"min":2,"covered":86,"cycles":792,"powers":[],"paths":{"8":7,"16":12,"32":16,"64":2}}
+{"l":64,"sign":1,"vertices":72,"edges":86,"min":2,"covered":86,"cycles":715,"powers":[16,32,64],"paths":{"8":7,"16":6,"32":4,"64":2}}
+{"l":128,"sign":-1,"vertices":136,"edges":166,"min":2,"covered":166,"cycles":11696,"powers":[],"paths":{"8":15,"16":28,"32":48,"64":64,"128":2}}
+{"l":128,"sign":1,"vertices":136,"edges":166,"min":2,"covered":166,"cycles":11351,"powers":[16,32,64,128],"paths":{"8":15,"16":14,"32":12,"64":8,"128":2}}

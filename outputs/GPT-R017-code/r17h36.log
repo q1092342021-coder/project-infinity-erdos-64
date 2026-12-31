@@ -1,0 +1,2 @@
+perms=384 all=1449 canonical=18 seeds=18
+none M=36 D=4 mode=3 lim=16 calls=5232227 pivots=3422850 tests=5611131 maxL=25 time=13.512

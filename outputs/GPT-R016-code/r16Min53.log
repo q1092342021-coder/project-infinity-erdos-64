@@ -1,0 +1,6 @@
+none N=53 lim=16 mode=3 id=0 A=0 M=25 calls=6561366 tests=5173767 maxL=20 time=7.155
+none N=53 lim=16 mode=3 id=1 A=1 M=26 calls=49432495 tests=46054999 maxL=20 time=54.676
+none N=53 lim=16 mode=3 id=2 A=2 M=26 calls=59243216 tests=58941208 maxL=19 time=54.294
+none N=53 lim=16 mode=3 id=3 A=3 M=26 calls=31469205 tests=32842407 maxL=19 time=33.973
+none N=53 lim=16 mode=3 id=4 A=4 M=27 calls=12890935 tests=14128956 maxL=19 time=15.738
+none N=53 lim=16 mode=3 id=5 A=2 M=26 calls=16611598 tests=16281840 maxL=19 time=12.975

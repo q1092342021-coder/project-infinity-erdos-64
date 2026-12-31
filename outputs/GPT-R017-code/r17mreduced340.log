@@ -1,0 +1,4 @@
+P=19 B=21 a=3 b=1 root=4 need=0 calls=701521
+P=20 B=20 a=3 b=1 root=4 need=0 calls=3893475
+P=19 B=21 a=1 b=3 root=4 need=0 calls=2222207
+total A=3 n=40 mode=31 rows=3 calls=6817203 time=1.109

@@ -1,0 +1,88 @@
+{
+  "meet": [
+    "iX.iZ.yX"
+  ],
+  "meetc": [
+    "iX.iZ.iL.yL"
+  ],
+  "meetf": [
+    "iX.iZ.yX.fX"
+  ],
+  "meetcf": [
+    "yZ.fZ",
+    "yZ.cZ",
+    "iX.iZ.iL.yZ.cL.fX!iZ"
+  ],
+  "both": [
+    "iX.iB.iL.yL"
+  ],
+  "basicf": [
+    "bX.yL.eL",
+    "bL.eX.fL",
+    "bX.yL.eL.eM.fM!eL",
+    "bL.yM.eX.eM.fL!eX"
+  ],
+  "basiccf": [
+    "yX.eX.cX.fX",
+    "bX.yX.eX.fX",
+    "bX.yX.eX.cX",
+    "bX.yX.eX.cX.fX!bX",
+    "yL.eL.cX.fX",
+    "bX.eX.cL.fL",
+    "bX.eL.cL.fX",
+    "bX.yX.eL.cL",
+    "bX.yX.eX.eL.cL.fX!eX",
+    "bL.eX.cX.fL",
+    "yL.eX.eL.eM.cX.fM",
+    "bX.eX.eL.eM.cL.fM",
+    "bX.yX.eL.eM.cL.fM!eL",
+    "bL.yM.eX.eL.eM.cX.fX!fX"
+  ],
+  "basicc": [
+    "yX.eX.cT",
+    "yT.eX.cX",
+    "yT.eX.cT",
+    "yT.eT.cX",
+    "yT.eT.cT",
+    "bX.eX.cX",
+    "bX.eT.cT",
+    "bX.yX.cT",
+    "bX.yX.eT",
+    "bX.yX.eT.cX!bX",
+    "bX.yX.eT.cX.cT!cX",
+    "bX.yX.eX.eT.cT!eX",
+    "bX.yT.cX",
+    "bX.yT.eX.cX!yT",
+    "bT.eX.cX",
+    "yX.eX.eT.eL.cL",
+    "yT.eL.cX.cT.cL",
+    "yT.eX.eT.eL.cL",
+    "yT.eX.eT.eL.cX.cT.cL",
+    "yL.eX.cL",
+    "yL.eT.cX.cT.cL",
+    "yL.eL.cX",
+    "yL.eL.cL",
+    "yL.eX.eT.eL.cT",
+    "yL.eX.eT.eL.cX.cT.cL",
+    "bX.eL.cL",
+    "bX.eL.cX.cT.cL",
+    "bX.eX.eT.eL.cX.cT.cL",
+    "bX.yX.eL.cX.cL!cX",
+    "bX.yX.eL.cT.cL!cL",
+    "bX.yX.eL.cX.cT.cL!bX",
+    "bX.yX.eX.eL.cL!eX",
+    "bX.yX.eT.eL.cL!eT",
+    "bX.yT.eL.cL!bX",
+    "bX.yT.eL.cL!yT",
+    "bX.yL.eT.eL.cX!eT",
+    "bT.yL.eX.eL.cX!eX",
+    "iX.iT.bX.yL.eL.cX"
+  ],
+  "six": [
+    "yB.eX!eX",
+    "iX.iB.yX.eX",
+    "iX.iB.yB.eX",
+    "iX.iB.iL.yX.eL!iX",
+    "iX.iB.iL.yB.eL!yB"
+  ]
+}

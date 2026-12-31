@@ -1,0 +1,33 @@
+done 2 cumulative=2564776
+done 3 cumulative=2564776
+done 4 cumulative=2780956
+done 5 cumulative=3579893
+done 6 cumulative=3806077
+done 7 cumulative=3806077
+done 8 cumulative=3822385
+done 9 cumulative=3909070
+done 10 cumulative=3951197
+done 11 cumulative=3971773
+done 12 cumulative=3995681
+done 13 cumulative=4017748
+done 14 cumulative=4029567
+done 15 cumulative=4029567
+done 16 cumulative=4029567
+done 17 cumulative=4029567
+done 18 cumulative=4030275
+done 19 cumulative=4030743
+done 20 cumulative=4038740
+done 21 cumulative=4059366
+done 22 cumulative=4110835
+done 23 cumulative=4199531
+done 24 cumulative=4285648
+done 25 cumulative=4285648
+done 26 cumulative=4473799
+done 27 cumulative=4995129
+done 28 cumulative=5862667
+done 29 cumulative=5862667
+done 30 cumulative=7289782
+nodes=81706653 leaves=7289782
+hist=[1321227, 1618581, 1401989, 1169261, 896079, 550206, 238898, 75817, 16819, 881, 24]
+depth=[2209923, 4031186, 2599133, 764937, 85609, 0]
+verified

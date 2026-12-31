@@ -1,0 +1,8 @@
+none A=3 n=31 mode=4 rows=0 calls=0 time=0.000
+none A=3 n=32 mode=4 rows=0 calls=0 time=0.023
+none A=3 n=33 mode=4 rows=4 calls=2296674 time=0.322
+none A=3 n=34 mode=4 rows=6 calls=4001788 time=0.578
+none A=3 n=35 mode=4 rows=10 calls=16025199 time=2.542
+none A=3 n=36 mode=4 rows=12 calls=24124836 time=3.875
+none A=3 n=37 mode=4 rows=18 calls=65145984 time=10.860
+none A=3 n=38 mode=4 rows=24 calls=135725284 time=23.513

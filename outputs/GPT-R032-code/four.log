@@ -1,0 +1,16 @@
+{"both":0,"long":128,"labelled":172,"matrix":54,"matching":175,"retained":139,"colour":36,"shortR":21,"orderR":31,"lengthR":65,"emptyM":45,"emptyOther":20,"shortP":2,"orderP":3,"sel":2}
+{"both":0,"long":128,"labelled":194,"matrix":49,"matching":416,"retained":909,"colour":1087,"shortR":187,"orderR":330,"shortP":237,"orderP":245,"lengthR":1488,"emptyOther":1295,"emptyM":1234,"lengthP":1066,"round2":25,"tried":25,"sel":3}
+{"both":0,"long":128,"labelled":10,"matrix":4,"matching":63,"retained":90,"colour":60,"shortR":12,"shortP":14,"orderR":20,"lengthR":546,"emptyOther":414,"emptyM":120,"round2":12,"tried":12,"sel":4}
+{"both":0,"long":128,"sel":5}
+{"both":0,"long":128,"sel":6}
+{"both":0,"long":128,"sel":7}
+{"both":0,"long":128,"sel":8}
+{"both":0,"long":128,"labelled":900,"matrix":61,"matching":766,"retained":3640,"colour":3715,"shortP":563,"shortR":179,"orderP":127,"lengthP":2088,"emptyOther":1902,"emptyM":1616,"orderR":353,"lengthR":1444,"round2":14,"tried":14,"sel":19}
+{"both":1,"long":128,"labelled":4,"matrix":1,"matching":1,"retained":1,"colour":28,"shortR":8,"orderR":4,"sel":2}
+{"both":1,"long":128,"sel":3}
+{"both":1,"long":128,"sel":4}
+{"both":1,"long":128,"sel":5}
+{"both":1,"long":128,"sel":6}
+{"both":1,"long":128,"sel":7}
+{"both":1,"long":128,"sel":8}
+{"both":1,"long":128,"labelled":180,"matrix":15,"matching":103,"retained":103,"colour":7260,"shortR":1531,"orderR":12777,"lengthR":14309,"emptyOther":14307,"round2":2,"tried":2,"sel":19}

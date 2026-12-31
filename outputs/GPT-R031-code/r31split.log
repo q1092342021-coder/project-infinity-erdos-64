@@ -1,0 +1,8 @@
+shard=0 prefix=1106 splits=12759 subtree=47841022
+shard=1 prefix=1106 splits=12759 subtree=34677770
+shard=2 prefix=1106 splits=12759 subtree=37536090
+shard=3 prefix=1106 splits=12759 subtree=52217726
+shard=4 prefix=1106 splits=12759 subtree=40215863
+shard=5 prefix=1106 splits=12759 subtree=43012196
+nodes=255501773 ms=131917
+none

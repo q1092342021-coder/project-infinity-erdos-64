@@ -1,0 +1,11 @@
+partial seeds=5 calls=4192089
+partial seeds=10 calls=4372574
+partial seeds=15 calls=4596434
+partial seeds=20 calls=4660688
+partial seeds=25 calls=6910236
+partial seeds=30 calls=8237596
+partial seeds=35 calls=9381591
+partial seeds=40 calls=12794550
+partial seeds=45 calls=14509278
+perms=3840 all=31117 canonical=45 seeds=45
+none M=40 D=5 mode=1 lim=16 calls=14509278 pivots=8984841 tests=16407286 maxL=28 time=25.465
